@@ -1547,12 +1547,6 @@
 		(uuid "68a8067a-22ff-4a2f-8edc-1ae3f58b4bc6")
 	)
 	(junction
-		(at 105.41 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77d81b4e-a253-4e9d-b471-8bd1d4922721")
-	)
-	(junction
 		(at 173.99 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1612,12 +1606,6 @@
 		(color 0 0 0 0)
 		(uuid "fc7bef60-e20f-4ab4-ac3a-de072f598f28")
 	)
-	(junction
-		(at 173.99 63.5)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "fd9a69bf-ddd9-4233-b234-3ebd6b899c95")
-	)
 	(wire
 		(pts
 			(xy 217.17 63.5) (xy 217.17 58.42)
@@ -1650,13 +1638,13 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 63.5) (xy 217.17 63.5)
+			(xy 181.61 63.5) (xy 217.17 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "177c1fb9-6db7-49ae-9ab9-6550fdb56141")
+		(uuid "12bae0ab-6199-4f99-b715-afa349e12d81")
 	)
 	(wire
 		(pts
@@ -1860,6 +1848,16 @@
 	)
 	(wire
 		(pts
+			(xy 105.41 74.93) (xy 105.41 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cd0f3f3-940a-41f5-827f-2d3430f6f109")
+	)
+	(wire
+		(pts
 			(xy 227.33 63.5) (xy 229.87 63.5)
 		)
 		(stroke
@@ -2010,16 +2008,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 74.93) (xy 105.41 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec0916a3-a456-4156-aaa5-fde2af598945")
-	)
-	(wire
-		(pts
 			(xy 73.66 73.66) (xy 110.49 73.66)
 		)
 		(stroke
@@ -2148,7 +2136,7 @@
 			(uuid "b76b767a-19f2-4db7-b9c9-085a64ff35b1")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR09")
 					(unit 1)
@@ -2227,7 +2215,7 @@
 			(uuid "c56442bc-9d4b-44f4-997c-b03f70a5abb5")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "C1")
 					(unit 1)
@@ -2304,7 +2292,7 @@
 			(uuid "301404c9-91d3-41b6-a20a-d55879670981")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR04")
 					(unit 1)
@@ -2384,7 +2372,7 @@
 			(uuid "4d112d55-8c98-40a7-979d-b020c2bd2d3b")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "R3")
 					(unit 1)
@@ -2469,7 +2457,7 @@
 			(uuid "297ae9a2-f535-44b4-b6a6-8d0956932473")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "U5")
 					(unit 1)
@@ -2551,7 +2539,7 @@
 			(uuid "8d67393a-4c49-470c-afc7-575bf03ab483")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "C4")
 					(unit 1)
@@ -2631,7 +2619,7 @@
 			(uuid "35e03321-dce8-48cd-a71c-e35e1c8d3dd1")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "C2")
 					(unit 1)
@@ -2713,7 +2701,7 @@
 			(uuid "e5a6c207-4480-444d-848c-11eb7a7afff3")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "R2")
 					(unit 1)
@@ -2791,7 +2779,7 @@
 			(uuid "77e054e2-c96f-4512-ba5e-4c1f5ce21cab")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR012")
 					(unit 1)
@@ -2872,7 +2860,7 @@
 			(uuid "9b332396-047c-47d5-8cd8-a7a8dd469662")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "R1")
 					(unit 1)
@@ -2949,7 +2937,7 @@
 			(uuid "99ccc6a9-f0da-48ec-9dfc-7657f9857e8c")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR010")
 					(unit 1)
@@ -3076,7 +3064,7 @@
 			(uuid "0ddfb716-3b3a-4a47-b4d5-b6fece50883f")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "U3")
 					(unit 1)
@@ -3154,7 +3142,7 @@
 			(uuid "ce4e38eb-6706-4b17-8419-02c438824b36")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR014")
 					(unit 1)
@@ -3232,7 +3220,7 @@
 			(uuid "02e71395-4d2a-49c4-846c-11c8408bee0e")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR08")
 					(unit 1)
@@ -3310,7 +3298,7 @@
 			(uuid "e30a2701-4263-4bf7-8099-d71429f939aa")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR02")
 					(unit 1)
@@ -3388,7 +3376,7 @@
 			(uuid "2c2e71e5-17ea-4701-816d-fb2c47b08cf6")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR06")
 					(unit 1)
@@ -3470,7 +3458,7 @@
 			(uuid "771f3966-59b5-45e1-9804-61d76e0792dc")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "C5")
 					(unit 1)
@@ -3552,7 +3540,7 @@
 			(uuid "393d8119-48bf-4cce-80ef-5d063991114c")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "L1")
 					(unit 1)
@@ -3630,7 +3618,7 @@
 			(uuid "f9d84044-44d2-44a3-b7b0-7c24279d517a")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR011")
 					(unit 1)
@@ -3708,7 +3696,7 @@
 			(uuid "f9e4f028-843b-457a-a6aa-73fe16e33280")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR07")
 					(unit 1)
@@ -3790,7 +3778,7 @@
 			(uuid "74c1281d-b4fe-4cb8-9f78-1b045c80d9ea")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "C3")
 					(unit 1)
@@ -3868,7 +3856,7 @@
 			(uuid "f3d7c4df-cb9c-4d0d-80d6-40b526c4d7b5")
 		)
 		(instances
-			(project "fring"
+			(project "schrader"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/4caf53eb-62b9-4487-89c7-64ae1a94d22a"
 					(reference "#PWR013")
 					(unit 1)
