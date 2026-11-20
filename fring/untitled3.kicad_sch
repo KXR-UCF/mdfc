@@ -3733,6 +3733,12 @@
 		(uuid "91a4b79c-77b4-46c6-9072-09c195349530")
 	)
 	(junction
+		(at 167.64 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "97bb1a1a-a89a-456b-9960-a5beb0827a55")
+	)
+	(junction
 		(at 226.06 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4337,6 +4343,16 @@
 			(type default)
 		)
 		(uuid "4c3535ec-425e-4683-8b33-b49035d236a1")
+	)
+	(wire
+		(pts
+			(xy 167.64 66.04) (xy 173.99 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dae4a86-c6e9-443f-a643-ab527115efce")
 	)
 	(wire
 		(pts
@@ -7151,6 +7167,85 @@
 			(project "fring"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/77687439-8e25-4e65-98c2-63a59849dfc7"
 					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 173.99 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "566f3fcd-bda2-443e-97e4-4a496f35dcea")
+		(property "Reference" "#PWR056"
+			(at 173.99 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 176.53 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 173.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 173.99 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "61afe4a5-0f12-4773-bcde-daff5fa6a6ed")
+		)
+		(instances
+			(project "fring"
+				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f/77687439-8e25-4e65-98c2-63a59849dfc7"
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)

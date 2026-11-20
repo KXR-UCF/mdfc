@@ -4065,7 +4065,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "155246b3-2d08-4584-84bc-e9494ab54f5c")
-		(property "Sheetname" "24V_1A_Boost_Converter"
+		(property "Sheetname" "24V_0.2A_Boost_Converter"
 			(at 145.415 24.6884 0)
 			(show_name no)
 			(do_not_autoplace no)

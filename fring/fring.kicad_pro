@@ -665,7 +665,7 @@
         "uuid": "52ec5281-98f9-4967-92c1-b39f2426ce6f"
       }
     ],
-    "used_designators": "#PWR1-74,C1-30,CR1-3,J1-2,J4-6,L1-6,R1-19,T1,U1-14",
+    "used_designators": "#PWR1-74,C1-30,CR1-3,J1-2,J4-6,L1-6,R1-21,T1,U1-14",
     "variants": []
   },
   "sheets": [
@@ -679,7 +679,7 @@
     ],
     [
       "155246b3-2d08-4584-84bc-e9494ab54f5c",
-      "24V_1A_Boost_Converter"
+      "24V_0.2A_Boost_Converter"
     ],
     [
       "77687439-8e25-4e65-98c2-63a59849dfc7",
