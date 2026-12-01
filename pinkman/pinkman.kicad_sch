@@ -5947,7 +5947,7 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 63.5) (xy 280.67 63.5)
+			(xy 265.43 63.5) (xy 287.02 63.5)
 		)
 		(stroke
 			(width 0)
@@ -6357,6 +6357,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 240.03) (xy 161.29 240.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a64e1f0-7409-42ad-96f7-6f99ff4f17a1")
+	)
+	(wire
+		(pts
 			(xy 365.76 175.26) (xy 381 175.26)
 		)
 		(stroke
@@ -6387,7 +6397,7 @@
 	)
 	(wire
 		(pts
-			(xy 142.24 212.09) (xy 161.29 212.09)
+			(xy 127 212.09) (xy 161.29 212.09)
 		)
 		(stroke
 			(width 0)
@@ -6434,6 +6444,16 @@
 			(type default)
 		)
 		(uuid "73b31e79-068d-41ab-a781-9757afc9924a")
+	)
+	(wire
+		(pts
+			(xy 378.46 226.06) (xy 360.68 226.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "769d02be-20b2-44cb-ac46-3cd4789dc7a7")
 	)
 	(wire
 		(pts
@@ -6524,6 +6544,16 @@
 			(type default)
 		)
 		(uuid "81b30110-80a2-4193-ba14-36741a824ba7")
+	)
+	(wire
+		(pts
+			(xy 152.4 237.49) (xy 161.29 237.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8246a6f1-b456-4d34-88f4-380701816d26")
 	)
 	(wire
 		(pts
@@ -6627,7 +6657,7 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 227.33) (xy 161.29 227.33)
+			(xy 137.16 227.33) (xy 140.97 227.33)
 		)
 		(stroke
 			(width 0)
@@ -6804,6 +6834,16 @@
 			(type default)
 		)
 		(uuid "cb1d5bab-fbea-4f95-8c8a-53401ac9532b")
+	)
+	(wire
+		(pts
+			(xy 148.59 227.33) (xy 161.29 227.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb636fa6-fbd0-4ba1-8bb5-a34efef8c03d")
 	)
 	(wire
 		(pts
@@ -7065,6 +7105,16 @@
 		)
 		(uuid "12d47572-864a-4a15-b18a-51b3c118c09b")
 	)
+	(label "I2C_IMU_CS_0"
+		(at 24.13 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13c730ff-41d9-4e20-8e8c-98c45d72b1d1")
+	)
 	(label "Radio_Reset_1"
 		(at 302.26 135.89 0)
 		(effects
@@ -7145,16 +7195,6 @@
 		)
 		(uuid "2ee12cdc-3987-4996-a3f7-e3dd6a9b58d0")
 	)
-	(label "I2C_IMU_CS_1"
-		(at 387.35 52.07 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "31c7b53a-e741-482d-998f-f40981e55443")
-	)
 	(label "SPI_LoRa_MOSI_1"
 		(at 389.89 133.35 180)
 		(effects
@@ -7184,6 +7224,16 @@
 			(justify right bottom)
 		)
 		(uuid "3c60a6c8-16e4-4a87-8021-145043ba17dc")
+	)
+	(label "I2C_SDA"
+		(at 152.4 240.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "44a9b9a0-a5d1-463e-8163-7c9cbb0ef1f5")
 	)
 	(label "I2C_SDA"
 		(at 71.12 40.64 180)
@@ -7235,6 +7285,16 @@
 		)
 		(uuid "4adc4663-d2d4-4b83-a1bd-ce321a1abd5e")
 	)
+	(label "I2C_SCL"
+		(at 152.4 237.49 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "595fec8d-1401-40bb-80a9-fc163e60c732")
+	)
 	(label "I2C_SDA"
 		(at 382.27 46.99 180)
 		(effects
@@ -7244,6 +7304,16 @@
 			(justify right bottom)
 		)
 		(uuid "60eb21d9-1fb0-4926-a883-3d11140da89c")
+	)
+	(label "SPI_LoRa_MISO_1"
+		(at 27.94 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "62feabc1-25c1-4c21-96be-e20cf02a2d18")
 	)
 	(label "SPI_LoRA_DIO0"
 		(at 77.47 53.34 180)
@@ -7326,7 +7396,7 @@
 		(uuid "850824c5-7478-4ea1-9baa-b8886d382a42")
 	)
 	(label "GPS_SAFEBOOTN_0"
-		(at 142.24 212.09 0)
+		(at 127 212.09 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7365,16 +7435,6 @@
 		)
 		(uuid "989a66d7-60e2-4ff0-bb92-2ae1d9ee15c4")
 	)
-	(label "I2C_IMU_CS_0"
-		(at 25.4 53.34 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "9d1efdd3-07f0-47f5-bf88-20b5ff5cde60")
-	)
 	(label "I2C_SCL"
 		(at 382.27 49.53 180)
 		(effects
@@ -7405,16 +7465,6 @@
 		)
 		(uuid "a518cd72-b8a7-475b-bc2e-dd26c4b90cfe")
 	)
-	(label "SPI_LoRa_MISO_1"
-		(at 24.13 45.72 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a6564172-3a9c-4a99-9a64-d400f8747e97")
-	)
 	(label "UART_GPS_TX_1"
 		(at 173.99 132.08 0)
 		(effects
@@ -7435,16 +7485,6 @@
 		)
 		(uuid "aa6276c7-b48b-4e9a-b70d-54ecf9eafe5f")
 	)
-	(label "SPI_LoRa_MOSI_1"
-		(at 24.13 43.18 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aabc75e7-8941-4e70-bf62-6da6542252b3")
-	)
 	(label "Vin"
 		(at 297.18 184.15 0)
 		(effects
@@ -7464,6 +7504,16 @@
 			(justify left bottom)
 		)
 		(uuid "b03082db-c26c-46cb-bff1-a1b8c2d3a4c7")
+	)
+	(label "SPI_LoRa_MOSI_1"
+		(at 25.4 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b07a1cf0-b094-4f80-bf05-7b6ad791a2a0")
 	)
 	(label "GPS_RESETN_0"
 		(at 246.38 219.71 180)
@@ -7575,6 +7625,16 @@
 		)
 		(uuid "d1910bff-aa09-4683-8f4a-5d8a6cd2995d")
 	)
+	(label "GPS_EXTINT_1"
+		(at 24.13 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d25291f6-eecb-4de3-b541-4a43ac24b6b9")
+	)
 	(label "SPI_LoRA_DIO5"
 		(at 245.11 209.55 180)
 		(effects
@@ -7644,16 +7704,6 @@
 			(justify right bottom)
 		)
 		(uuid "eee9b8c8-ff3e-4fb6-8645-1d4238908fb8")
-	)
-	(label "GPS_EXTINT_1"
-		(at 27.94 48.26 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "f2085c0d-0cdc-4bad-86c6-3ddc50b3c7b9")
 	)
 	(label "SPI_LoRA_DIO4"
 		(at 142.24 217.17 0)
@@ -8639,6 +8689,88 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 378.46 229.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3c941c05-5b2b-456c-b867-47581e9128cf")
+		(property "Reference" "C6"
+			(at 382.27 228.5999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10 nF"
+			(at 382.27 231.1399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(at 379.4252 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 378.46 229.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "c54fa35d-d8be-4424-8f1e-3f40f8b73248")
+		)
+		(pin "1"
+			(uuid "a0bc358a-9772-4add-a2c9-daf59533e1b2")
+		)
+		(instances
+			(project "pinkman"
+				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 364.49 128.27 90)
 		(unit 1)
@@ -8790,6 +8922,86 @@
 			(project "pinkman"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
 					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 144.78 227.33 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "45294702-d365-4b81-aa2d-5892ab5fc196")
+		(property "Reference" "C7"
+			(at 144.78 219.71 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 nF"
+			(at 144.78 222.25 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 226.3648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 144.78 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab1e2255-9cb0-422f-834a-dda3bf9dcc4c")
+		)
+		(pin "2"
+			(uuid "34ed816c-32e1-46c5-a15d-8e98126ca277")
+		)
+		(instances
+			(project "pinkman"
+				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -9628,6 +9840,84 @@
 			(project "pinkman"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
 					(reference "U1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 287.02 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6a12cd63-8f58-476c-b680-faddd5158b6d")
+		(property "Reference" "#PWR057"
+			(at 287.02 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 287.02 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+			(at 287.02 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 287.02 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 287.02 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92a4f088-464f-4a74-ad81-26faa1a6f23d")
+		)
+		(instances
+			(project "pinkman"
+				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -11292,6 +11582,84 @@
 			(project "pinkman"
 				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
 					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 387.35 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "98b85672-2b33-4ff4-a93d-544fb13aba4b")
+		(property "Reference" "#PWR044"
+			(at 387.35 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 387.35 46.99 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"
+			(at 387.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 387.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 387.35 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e739a102-c735-4841-b670-17ae000aa001")
+		)
+		(instances
+			(project "pinkman"
+				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -13442,84 +13810,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 360.68 226.06 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e9626a9b-c84b-4025-890b-eb9ca49b9718")
-		(property "Reference" "#PWR038"
-			(at 367.03 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 360.68 224.028 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 360.68 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 360.68 226.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c82aa0d0-10d4-4684-924c-bd23f6d5fcae")
-		)
-		(instances
-			(project "pinkman"
-				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
-					(reference "#PWR038")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 318.77 128.27 270)
 		(unit 1)
 		(body_style 1)
@@ -14045,6 +14335,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 378.46 233.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fb293724-ca95-4486-879d-369e63d58712")
+		(property "Reference" "#PWR038"
+			(at 378.46 240.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 380.492 233.68 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 378.46 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 378.46 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 378.46 233.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1d8a361d-f231-40de-8366-96589c44c4fb")
+		)
+		(instances
+			(project "pinkman"
+				(path "/52ec5281-98f9-4967-92c1-b39f2426ce6f"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 279.4 215.9 270)
 		(unit 1)
 		(body_style 1)
@@ -14145,7 +14513,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10 pF"
+		(property "Value" "22 uF"
 			(at 384.81 182.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
