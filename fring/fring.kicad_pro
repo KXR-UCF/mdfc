@@ -615,102 +615,12 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Label",
-          "name": "Label",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MANUFACTURER",
-          "name": "MANUFACTURER",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MF",
-          "name": "MF",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MP",
-          "name": "MP",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "PARTREV",
-          "name": "PARTREV",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Package",
-          "name": "Package",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Price",
-          "name": "Price",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Purchase-URL",
-          "name": "Purchase-URL",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "STANDARD",
-          "name": "STANDARD",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SnapEDA_Link",
-          "name": "SnapEDA_Link",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Field5",
-          "name": "Field5",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Check_prices",
-          "name": "Check_prices",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Availability",
-          "name": "Availability",
-          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "",
+      "name": "Default Editing",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -755,7 +665,7 @@
         "uuid": "52ec5281-98f9-4967-92c1-b39f2426ce6f"
       }
     ],
-    "used_designators": "#PWR1-19,C1-5,CR1,J1-2,J4,L1,R1-3,T1,U1-5",
+    "used_designators": "#PWR1-74,C1-30,CR1-3,J1-2,J4-6,L1-6,R1-21,T1,U1-14",
     "variants": []
   },
   "sheets": [
@@ -764,8 +674,16 @@
       "fring"
     ],
     [
-      "4caf53eb-62b9-4487-89c7-64ae1a94d22a",
+      "e7985b1b-60e0-4b30-924a-e7ff2a6da1c0",
       "5V_2.5A_Buck_Converter"
+    ],
+    [
+      "155246b3-2d08-4584-84bc-e9494ab54f5c",
+      "24V_0.2A_Boost_Converter"
+    ],
+    [
+      "77687439-8e25-4e65-98c2-63a59849dfc7",
+      "5V_10A_Buck_Converter"
     ]
   ],
   "text_variables": {},
